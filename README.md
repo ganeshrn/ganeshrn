@@ -48,6 +48,7 @@ I design the software that lets automation configure networks and IT systems at 
 
 - **ICSE 2027** – Program Committee member, [SE in Practice (SEIP) track](https://conf.researchr.org/profile/icse-2027/ganeshnalawade)
 - **ReCode 2027** (co-located with ICSE) – [Program Committee member](https://conf.researchr.org/profile/icse-2027/ganeshnalawade)
+- **SANER 2027** – Program Committee member, [Tool Demo track](https://conf.researchr.org/track/saner-2027/saner-2027-tool-demo-track)
 - **ASE 2026** – Program Committee member, [Industry Showcase track](https://conf.researchr.org/profile/ase-2026/ganeshnalawade)
 - **FSE 2026** – Program Committee member, [Industry Papers track](https://conf.researchr.org/profile/fse-2026/ganeshnalawade)
 
