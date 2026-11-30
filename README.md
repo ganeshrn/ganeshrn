@@ -1,7 +1,8 @@
 # Hi, I'm Ganesh Nalawade 👋
 
-**Senior Principal Software Engineer & Architect, [Red Hat Ansible Automation Platform](https://www.redhat.com/en/technologies/management/ansible)**
-Durham, North Carolina
+**Senior Principal Software Engineer & Architect, [Red Hat Ansible Automation Platform](https://www.redhat.com/en/technologies/management/ansible)**<br>
+🧩 **Infrastructure and Network Automation Software Engineering** · network automation frameworks · AI-assisted generation of automation code<br>
+📍 Durham, North Carolina
 
 I design the software that lets automation configure networks and IT systems at scale, and I apply large language models to generate that automation code. I've spent 17+ years building network manageability, programmability and automation tooling at Red Hat, Juniper Networks and Huawei.
 
