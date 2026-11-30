@@ -73,12 +73,6 @@ I design the software that lets automation configure networks and IT systems at 
 ![NETCONF/YANG](https://img.shields.io/badge/NETCONF%20%2F%20YANG-555555)
 ![LLMs](https://img.shields.io/badge/LLMs%20%26%20Code%20Generation-412991)
 
-### 🧭 Career path
-
-`Red Hat (2016 – present)` · `Juniper Networks – JUNOS manageability` · `Huawei – NETCONF/YANG` · `Sasken` · `Axiom Design Automation`
-
-🎓 International Institute of Information Technology, Hyderabad — VLSI & Embedded Systems
-
 ---
 
 <picture>
