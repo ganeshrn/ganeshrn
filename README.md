@@ -15,9 +15,9 @@ I design the software that lets automation configure networks and IT systems at 
 
 ### 📈 At a glance
 
-| 64M+ | 100+ | 1.33M+ | 10,696 |
-|:---:|:---:|:---:|:---:|
-| [ansible.netcommon](https://galaxy.ansible.com/ui/repo/published/ansible/netcommon/) downloads | collections that depend on it | [VS Code Ansible extension](https://marketplace.visualstudio.com/items?itemName=redhat.ansible) installs | Ansible Lightspeed users (ASE 2024) |
+| 64M+ | 100+ | 1.33M+ |
+|:---:|:---:|:---:|
+| [ansible.netcommon](https://galaxy.ansible.com/ui/repo/published/ansible/netcommon/) downloads | collections that depend on it | [VS Code Ansible extension](https://marketplace.visualstudio.com/items?itemName=redhat.ansible) installs |
 
 ### 🔭 What I work on
 
