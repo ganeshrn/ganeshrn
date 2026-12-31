@@ -4,7 +4,7 @@
 🧩 **Infrastructure and Network Automation Software Engineering** · network automation frameworks · AI-assisted generation of automation code<br>
 📍 Durham, North Carolina
 
-I design the software that lets automation configure networks and IT systems at scale, and I apply large language models to generate that automation code. I've spent 17+ years building network manageability, programmability and automation tooling at Red Hat, Juniper Networks and Huawei.
+I design the software that lets automation configure networks and IT systems at scale, and I apply large language models to generate that automation code. I've spent 18+ years building infrastructure manageability, programmability and automation tooling.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ganeshrn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ganeshrn/)
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Ganesh%20Nalawade-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=O2MTOZQAAAAJ&hl=en)
